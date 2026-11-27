@@ -9,7 +9,7 @@ import java.util.LinkedHashSet;
 import java.util.Set;
 import net.runelite.api.Client;
 import net.runelite.api.widgets.Widget;
-import net.runelite.api.widgets.WidgetInfo;
+import net.runelite.api.gameval.InterfaceID;
 import net.runelite.client.ui.overlay.OverlayPanel;
 import net.runelite.client.ui.overlay.OverlayPosition;
 import net.runelite.client.ui.overlay.components.LineComponent;
@@ -19,10 +19,10 @@ final class PolskieNapisy extends OverlayPanel
 {
     private static final Font FONT = new Font(Font.SANS_SERIF, Font.PLAIN, 13);
     private static final int TEXT_WIDTH = 290;
-    private static final WidgetInfo[] TEXT_WIDGETS = {
-        WidgetInfo.DIALOG_NPC_TEXT, WidgetInfo.DIALOG_PLAYER_TEXT,
-        WidgetInfo.DIALOG_SPRITE_TEXT, WidgetInfo.DIALOG_OPTION_OPTIONS,
-        WidgetInfo.DIARY_QUEST_WIDGET_TITLE, WidgetInfo.DIARY_QUEST_WIDGET_TEXT
+    private static final int[] TEXT_WIDGETS = {
+        InterfaceID.ChatLeft.TEXT, InterfaceID.ChatRight.TEXT,
+        InterfaceID.Objectbox.TEXT, InterfaceID.Chatmenu.OPTIONS,
+        InterfaceID.Questjournal.TITLE, InterfaceID.Questjournal.TEXTLAYER
     };
 
     private final Client client;
@@ -46,9 +46,9 @@ final class PolskieNapisy extends OverlayPanel
         }
 
         Set<String> translations = new LinkedHashSet<>();
-        for (WidgetInfo info : TEXT_WIDGETS)
+        for (int componentId : TEXT_WIDGETS)
         {
-            collect(client.getWidget(info), translations);
+            collect(client.getWidget(componentId), translations);
         }
         if (translations.isEmpty())
         {
