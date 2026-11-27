@@ -1,0 +1,189 @@
+Talk-to	Porozmawiaj
+Bank	Otwórz bank
+Trade	Handluj
+Trade with	Handluj z
+Exchange	Otwórz giełdę
+Examine	Zbadaj
+Attack	Zaatakuj
+Walk here	Podejdź tutaj
+Follow	Podążaj za
+Lookup	Sprawdź
+Cancel	Anuluj
+Take	Podnieś
+Drop	Upuść
+Destroy	Zniszcz
+Use	Użyj
+Wear	Załóż
+Wield	Dobyj
+Equip	Załóż
+Remove	Zdejmij
+Open	Otwórz
+Close	Zamknij
+Enter	Wejdź
+Exit	Wyjdź
+Climb	Wespnij się
+Climb-up	Wejdź wyżej
+Climb-down	Zejdź niżej
+Climb-over	Przejdź górą
+Cross	Przejdź
+Jump	Skocz
+Jump-over	Przeskocz
+Search	Przeszukaj
+Check	Sprawdź
+Check-charges	Sprawdź ładunki
+Check-health	Sprawdź stan rośliny
+Inspect	Obejrzyj
+Read	Przeczytaj
+Eat	Zjedz
+Drink	Wypij
+Sip	Upij łyk
+Pour	Wylej
+Empty	Opróżnij
+Fill	Napełnij
+Cook	Ugotuj
+Bake	Upiecz
+Smelt	Wytop
+Smith	Wykuj
+Craft	Wytwórz
+Make	Zrób
+Fletch	Obrób drewno
+Chop down	Zetnij
+Cut	Przetnij
+Mine	Wydobądź
+Fish	Łów
+Lure	Łów na przynętę
+Bait	Łów na przynętę
+Net	Łów siecią
+Small Net	Łów małą siecią
+Big Net	Łów dużą siecią
+Cage	Łów klatką
+Harpoon	Łów harpunem
+Barehand	Łów gołymi rękami
+Pick	Zerwij
+Pick-up	Podnieś
+Pickpocket	Okradnij
+Plant	Posadź
+Water	Podlej
+Harvest	Zbierz plony
+Rake	Usuń chwasty
+Clear	Usuń
+Prune	Przytnij
+Pay	Zapłać
+Buy	Kup
+Sell	Sprzedaj
+Buy 1	Kup 1
+Buy 5	Kup 5
+Buy 10	Kup 10
+Buy 50	Kup 50
+Sell 1	Sprzedaj 1
+Sell 5	Sprzedaj 5
+Sell 10	Sprzedaj 10
+Sell 50	Sprzedaj 50
+Deposit	Wpłać
+Deposit-1	Wpłać 1
+Deposit-5	Wpłać 5
+Deposit-10	Wpłać 10
+Deposit-X	Wpłać wybraną liczbę
+Deposit-All	Wpłać wszystko
+Withdraw	Wypłać
+Withdraw-1	Wypłać 1
+Withdraw-5	Wypłać 5
+Withdraw-10	Wypłać 10
+Withdraw-X	Wypłać wybraną liczbę
+Withdraw-All	Wypłać wszystko
+Withdraw-All-but-1	Wypłać wszystko oprócz 1
+Deposit inventory	Schowaj zawartość plecaka
+Deposit worn items	Schowaj wyposażenie
+Teleport	Teleportuj się
+Cast	Rzuć zaklęcie
+Activate	Włącz
+Deactivate	Wyłącz
+Toggle	Przełącz
+Configure	Skonfiguruj
+Settings	Ustawienia
+Switch	Przełącz
+Select	Wybierz
+Continue	Kontynuuj
+Accept	Zaakceptuj
+Decline	Odrzuć
+Confirm	Potwierdź
+Collect	Odbierz
+Collect-to-bank	Odbierz do banku
+Collect-to-inventory	Odbierz do plecaka
+Travel	Podróżuj
+Sail	Płyń
+Board	Wejdź na pokład
+Disembark	Zejdź na ląd
+Quick-travel	Podróżuj szybko
+Quick-join	Dołącz szybko
+Join	Dołącz
+Leave	Opuść
+Invite	Zaproś
+Pray	Pomódl się
+Pray-at	Pomódl się przy
+Bury	Zakop
+Light	Zapal
+Extinguish	Zgaś
+Push	Pchnij
+Pull	Pociągnij
+Repair	Napraw
+Build	Zbuduj
+Dismantle	Rozmontuj
+Unlock	Odblokuj
+Lock	Zablokuj
+Chase	Pogoń
+Shear	Ostrzyż
+Milk	Wydoj
+Clean	Oczyść
+Feed	Nakarm
+Pet	Pogłaszcz
+Call	Zawołaj
+Withdraw-50	Wypłać 50
+Deposit-50	Wpłać 50
+Withdraw-All-but-one	Wypłać wszystko oprócz 1
+Deposit-all-inventory	Schowaj cały plecak
+Deposit-all-equipment	Schowaj całe wyposażenie
+Bank-all	Schowaj wszystko
+Take-1	Weź 1
+Take-5	Weź 5
+Take-10	Weź 10
+Take-X	Weź wybraną liczbę
+Take-All	Weź wszystko
+Quick-open	Otwórz szybko
+Quick-enter	Wejdź szybko
+Quick-exit	Wyjdź szybko
+Quick-pay	Zapłać szybko
+Quick-pass	Przejdź szybko
+Quick-teleport	Teleportuj się szybko
+View	Wyświetl
+View-guide	Wyświetl poradnik
+Open-guide	Otwórz poradnik
+Open-log	Otwórz dziennik
+Check-status	Sprawdź stan
+Collect-reward	Odbierz nagrodę
+Claim	Odbierz
+Claim-reward	Odbierz nagrodę
+Buy-all	Kup wszystko
+Sell-all	Sprzedaj wszystko
+Add	Dodaj
+Apply	Zastosuj
+Combine	Połącz
+Unlock-all	Odblokuj wszystko
+Reset	Zresetuj
+View-offer	Zobacz ofertę
+Abort offer	Anuluj ofertę
+Grand Exchange	Otwórz giełdę
+Deposit-loot	Schowaj łupy
+Inspect-contract	Obejrzyj kontrakt
+Weave	Utkaj
+Recharge	Naładuj
+Charge	Naładuj
+Uncharge	Rozładuj
+Chisel	Obrób dłutem
+Grind	Zmiel
+Crush	Rozkrusz
+String	Załóż cięciwę
+Clean-all	Oczyść wszystko
+Burn	Spal
+Sacrifice	Złóż w ofierze
+Feed-all	Nakarm wszystkie
