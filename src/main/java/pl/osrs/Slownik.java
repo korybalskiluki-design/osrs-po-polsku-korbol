@@ -51,7 +51,7 @@ final class Slownik
         return text == null ? null : translations.get(key(text));
     }
 
-    private static String key(String text)
+    static String key(String text)
     {
         return text.replace('’', '\'').replace('\u00a0', ' ').strip()
             .replaceAll("\\s+", " ").toLowerCase(Locale.ROOT);
