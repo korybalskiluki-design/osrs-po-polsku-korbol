@@ -48,6 +48,7 @@ Quest complete!	Zadanie ukończone!
 Quest not started	Zadanie nierozpoczęte
 In progress	W toku
 Completed	Ukończone
+Completed:	Ukończone:
 Free Quests	Darmowe zadania
 Members' Quests	Zadania dla członków
 Miniquests	Minizadania
@@ -136,3 +137,577 @@ The Fremennik Isles	Wyspy Fremenników
 A Tail of Two Cats	Opowieść o dwóch kotach
 A Porcine of Interest	Podejrzana świnia
 Below Ice Mountain	Pod Lodową Górą
+Skills	Umiejętności
+Combat level	Poziom walki
+Total level	Łączny poziom
+Attack	Atak
+Defence	Obrona
+Strength	Siła
+Hitpoints	Punkty życia
+Ranged	Walka dystansowa
+Prayer	Modlitwa
+Magic	Magia
+Cooking	Gotowanie
+Woodcutting	Wyrąb drewna
+Fletching	Wyrób łuków i strzał
+Fishing	Wędkarstwo
+Firemaking	Rozpalanie ognia
+Crafting	Rzemiosło
+Smithing	Kowalstwo
+Mining	Górnictwo
+Herblore	Zielarstwo
+Agility	Zwinność
+Thieving	Złodziejstwo
+Slayer	Zabijanie potworów
+Farming	Rolnictwo
+Runecraft	Tworzenie run
+Hunter	Łowiectwo
+Construction	Budownictwo
+Sailing	Żeglarstwo
+Quest points:	Punkty zadań:
+Requirements	Wymagania
+Recommended	Zalecane
+Start point	Punkt rozpoczęcia
+Official difficulty	Oficjalna trudność
+Official length	Oficjalna długość
+Members only	Tylko dla członków
+Quest point	Punkt zadań
+I have completed this quest.	To zadanie jest już ukończone.
+I have not started this quest yet.	To zadanie jeszcze się nie rozpoczęło.
+I need a bucket of milk, a pot of flour and an egg.	Potrzebuję wiadra mleka, garnka mąki i jajka.
+I need to bring the ingredients to the Cook.	Muszę zanieść składniki kucharzowi.
+I have given the Cook all of the ingredients.	Wszystkie składniki zostały oddane kucharzowi.
+I should talk to Fred the Farmer.	Trzeba porozmawiać z farmerem Fredem.
+I need to shear some sheep and spin the wool.	Muszę ostrzyc owce i uprząść wełnę.
+I should speak to Father Aereck in Lumbridge.	Trzeba porozmawiać z ojcem Aereckiem w Lumbridge.
+I should speak to Duke Horacio in Lumbridge Castle.	Trzeba porozmawiać z księciem Horaciem w zamku Lumbridge.
+I should speak to Hetty in Rimmington.	Trzeba porozmawiać z Hetty w Rimmington.
+I should speak to Morgan in Draynor Village.	Trzeba porozmawiać z Morganem w wiosce Draynor.
+I should speak to the Gypsy in Varrock.	Trzeba porozmawiać z wróżką w Varrock.
+The Giant Dwarf	Olbrzymi krasnolud
+Between a Rock...	Między młotem a kowadłem…
+Another Slice of H.A.M.	Kolejny plaster H.A.M.
+Death to the Dorgeshuun	Śmierć Dorgeshuunom
+The Lost Tribe	Zaginione plemię
+The Hand in the Sand	Dłoń w piasku
+Horror from the Deep	Groza z głębin
+Creature of Fenkenstrain	Stworzenie Fenkenstraina
+Ghosts Ahoy	Ahoj, duchy!
+Animal Magnetism	Zwierzęcy magnetyzm
+A Taste of Hope	Smak nadziei
+Sins of the Father	Grzechy ojca
+Priest in Peril	Kapłan w niebezpieczeństwie
+Nature Spirit	Duch natury
+In Search of the Myreque	W poszukiwaniu Myreque
+In Aid of the Myreque	Na pomoc Myreque
+Darkness of Hallowvale	Ciemność Hallowvale
+A Night at the Theatre	Noc w teatrze
+The Blood Moon Rises	Wschodzi Krwawy Księżyc
+Graveyard.	Cmentarz.
+Show on Map	Pokaż na mapie
+Difficulty:	Poziom trudności:
+Grandmaster	Wielki mistrz
+Length:	Długość:
+Very Long	Bardzo długie
+Storyline:	Wątek fabularny:
+Release Year:	Rok wydania:
+Requirements:	Wymagania:
+Recommendations:	Zalecenia:
+Skill: Slayer	zabijaniu potworów
+Skill: Woodcutting	wyrębie drewna
+Skill: Smithing	kowalstwie
+Skill: Cooking	gotowaniu
+Skill: Fletching	wyrobie łuków i strzał
+Skill: Mining	górnictwie
+Skill: Hunter	łowiectwie
+Skill: Crafting	rzemiośle
+Skill: Herblore	zielarstwie
+Skill: Magic	magii
+
+# Tytuły zadań, minizadań i podzadań zweryfikowane z katalogiem RuneLite.
+The Ascent of Arceuus	Wzlot Arceuus
+Alfred Grimhand's Barcrawl	Rajd po karczmach Alfreda Grimhanda
+Bear Your Soul	Niedźwiedzie serce
+Big Chompy Bird Hunting	Polowanie na wielkie chompy
+Biohazard	Zagrożenie biologiczne
+Bone Voyage	Kościana wyprawa
+Cabin Fever	Gorączka pokładowa
+Clock Tower	Wieża zegarowa
+Cold War	Zimna wojna
+Contact!	Kontakt!
+Curse of the Empty Lord	Klątwa Pustego Władcy
+Death Plateau	Płaskowyż śmierci
+Devious Minds	Podstępne umysły
+Dream Mentor	Mistrz snów
+Dwarf Cannon	Krasnoludzkie działo
+Eadgar's Ruse	Podstęp Eadgara
+Eagles' Peak	Orli Szczyt
+Elemental Workshop I	Warsztat żywiołów I
+Elemental Workshop II	Warsztat żywiołów II
+Enakhra's Lament	Lament Enakhry
+The Enchanted Key	Zaczarowany klucz
+Enlightened Journey	Oświecona podróż
+Enter the Abyss	Wejście do Otchłani
+The Eyes of Glouphrie	Oczy Glouphriego
+Family Crest	Herb rodowy
+Family Pest	Rodzinny utrapieniec
+The Feud	Waśń
+Fishing Contest	Zawody wędkarskie
+Forgettable Tale...	Opowieść do zapomnienia...
+The Fremennik Exiles	Wygnańcy Fremenników
+The General's Shadow	Cień generała
+Gertrude's Cat	Kot Gertrudy
+The Golem	Golem
+The Great Brain Robbery	Wielki rabunek mózgów
+Grim Tales	Ponure baśnie
+Haunted Mine	Nawiedzona kopalnia
+Hazeel Cult	Kult Hazeela
+Heroes' Quest	Próba bohaterów
+Icthlarin's Little Helper	Mały pomocnik Icthlarina
+In Search of Knowledge	W poszukiwaniu wiedzy
+Jungle Potion	Mikstura z dżungli
+King's Ransom	Okup za króla
+Lair of Tarn Razorlor	Kryjówka Tarna Razorlora
+Legends' Quest	Próba legend
+Lunar Diplomacy	Księżycowa dyplomacja
+Mage Arena I	Arena magów I
+Mage Arena II	Arena magów II
+Making Friends with My Arm	Przyjaźń z My Arm
+Merlin's Crystal	Kryształ Merlina
+Misthalin Mystery	Tajemnica Misthalinu
+Monk's Friend	Przyjaciel mnicha
+Mountain Daughter	Córka gór
+Mourning's End Part I	Koniec żałoby I
+Mourning's End Part II	Koniec żałoby II
+Murder Mystery	Zagadka morderstwa
+My Arm's Big Adventure	Wielka przygoda My Arm
+Observatory Quest	Zadanie obserwatorium
+Olaf's Quest	Zadanie Olafa
+Plague City	Miasto zarazy
+Rag and Bone Man I	Szmaciarz i zbieracz kości I
+Rag and Bone Man II	Szmaciarz i zbieracz kości II
+Ratcatchers	Szczurołapy
+Recruitment Drive	Zaciąg
+Regicide	Królobójstwo
+Roving Elves	Wędrowne elfy
+Royal Trouble	Królewskie kłopoty
+Rum Deal	Interes z rumem
+Scorpion Catcher	Łowca skorpionów
+Sea Slug	Morski ślimak
+Shades of Mort'ton	Cienie Mort'ton
+Shadow of the Storm	Cień burzy
+Sheep Herder	Zaganianie owiec
+Skippy and the Mogres	Skippy i mogry
+The Slug Menace	Zagrożenie ze strony ślimaków
+Song of the Elves	Pieśń elfów
+A Soul's Bane	Zguba duszy
+Spirits of the Elid	Duchy Elidu
+Swan Song	Łabędzi śpiew
+Tai Bwo Wannai Trio	Trójka z Tai Bwo Wannai
+Tears of Guthix	Łzy Guthiksa
+Throne of Miscellania	Tron Miscellanii
+Tower of Life	Wieża życia
+Tribal Totem	Plemienny totem
+Troll Romance	Trolli romans
+Troll Stronghold	Twierdza trolli
+Underground Pass	Podziemna przeprawa
+Wanted!	Poszukiwany!
+Watchtower	Wieża strażnicza
+What Lies Below	Co kryje się pod ziemią
+Witch's House	Dom wiedźmy
+Zogre Flesh Eaters	Zogry, pożeracze mięsa
+The Frozen Door	Zamarznięte drzwi
+Land of the Goblins	Kraina goblinów
+Hopespear's Will	Testament Hopespeara
+Temple of the Eye	Świątynia Oka
+Beneath Cursed Sands	Pod przeklętymi piaskami
+Sleeping Giants	Śpiący olbrzymi
+The Garden of Death	Ogród śmierci
+Into the Tombs	W głąb grobowców
+Recipe for Disaster - Another Cook's Quest	Przepis na katastrofę - kolejne zadanie kucharza
+Recipe for Disaster - Mountain Dwarf	Przepis na katastrofę - górski krasnolud
+Recipe for Disaster - Wartface & Bentnoze	Przepis na katastrofę - Wartface i Bentnoze
+Recipe for Disaster - Pirate Pete	Przepis na katastrofę - pirat Pete
+Recipe for Disaster - Lumbridge Guide	Przepis na katastrofę - przewodnik z Lumbridge
+Recipe for Disaster - Evil Dave	Przepis na katastrofę - Zły Dave
+Recipe for Disaster - Skrach Uglogwee	Przepis na katastrofę - Skrach Uglogwee
+Recipe for Disaster - Sir Amik Varze	Przepis na katastrofę - sir Amik Varze
+Recipe for Disaster - King Awowogei	Przepis na katastrofę - król Awowogei
+Recipe for Disaster - Culinaromancer	Przepis na katastrofę - kulinaromanta
+Secrets of the North	Sekrety północy
+His Faithful Servants	Jego wierni słudzy
+The Path of Glouphrie	Ścieżka Glouphriego
+Children of the Sun	Dzieci słońca
+Barbarian Training	Szkolenie barbarzyńskie
+Defender of Varrock	Obrońca Varrock
+While Guthix Sleeps	Gdy Guthix śpi
+Twilight's Promise	Obietnica zmierzchu
+At First Light	O świcie
+Perilous Moons	Niebezpieczne księżyce
+The Ribbiting Tale of a Lily Pad Labour Dispute	Rechocząca opowieść o strajku na liściu lilii
+The Heart of Darkness	Jądro ciemności
+Death on the Isle	Śmierć na wyspie
+Meat and Greet	Mięsne powitanie
+Ethically Acquired Antiquities	Etycznie pozyskane antyki
+The Curse of Arrav	Klątwa Arrava
+The Final Dawn	Ostatni świt
+Shadows of Custodia	Cienie Custodii
+Scrambled!	Jajeczny zamęt!
+Vale Totems	Totemy doliny
+Pandemonium	Pandemonium
+Prying Times	Czas na wścibstwo
+Current Affairs	Sprawy na fali
+Troubled Tortugans	Tortuganie w opałach
+The Red Reef	Czerwona Rafa
+Fallen From Grace	Upadek z łask
+Learning the Ropes	Pierwsze kroki
+The Ides of Milk	Mleczne idy
+A New Leaf	Nowy liść
+Rag and Bone Man III	Szmaciarz i zbieracz kości III
+A Ruff Situation	Psia sprawa
+Crab Quest	Krabia wyprawa
+The Fractured Archive	Rozbite archiwum
+Daddy's Home	Tata wrócił
+Mudfoot's Big Adventure	Wielka przygoda Mudfoota
+The Writing's on the Wall	Napis na ścianie
+A Shell of a Friend	Przyjaciel w skorupie
+The Birds and the Wasps	Ptaki i osy
+The Graveyard	Cmentarz
+
+# Wspólne etykiety i wartości pergaminów
+Quest Requirements:	Wymagane zadania:
+Skill Requirements:	Wymagane umiejętności:
+Item Requirements:	Wymagane przedmioty:
+Items Required:	Wymagane przedmioty:
+Rewards:	Nagrody:
+Start point:	Punkt rozpoczęcia:
+Enemies to defeat:	Przeciwnicy do pokonania:
+None	Brak
+Novice	Nowicjusz
+Intermediate	Średnio zaawansowany
+Experienced	Doświadczony
+Master	Mistrz
+Special	Specjalny
+Very Short	Bardzo krótkie
+Short	Krótkie
+Medium	Średnie
+Long	Długie
+Standalone	Samodzielne
+Show on map.	Pokaż na mapie.
+Quest completed!	Zadanie ukończone!
+Quest Complete	Zadanie ukończone
+Congratulations!	Gratulacje!
+Members only:	Tylko dla członków:
+Skill: Attack	ataku
+Skill: Defence	obronie
+Skill: Strength	sile
+Skill: Hitpoints	punktach życia
+Skill: Ranged	walce dystansowej
+Skill: Prayer	modlitwie
+Skill: Fishing	wędkarstwie
+Skill: Firemaking	rozpalaniu ognia
+Skill: Agility	zwinności
+Skill: Thieving	złodziejstwie
+Skill: Farming	rolnictwie
+Skill: Runecraft	tworzeniu run
+Skill: Runecrafting	tworzeniu run
+Skill: Construction	budownictwie
+Skill: Sailing	żeglarstwie
+
+# Krótkie kwestie dialogowe i nazwy ról
+I'd like to collect items.	Chcę odebrać przedmioty.
+I'd like to buy more bank slots.	Chcę kupić więcej miejsc w banku.
+Welcome to the Bank of Gielinor.	Witaj w Banku Gielinoru.
+Banker	Bankier
+Grand Exchange Clerk	Pracownik Wielkiej Giełdy
+Grand Exchange Tutor	Instruktor Wielkiej Giełdy
+I found the cog.	Mam trybik.
+What's the plan?	Jaki jest plan?
+How are you doing, Ivan?	Jak się trzymasz, Ivan?
+Could I have those supplies you found?	Mogę dostać te zapasy?
+Not really.	Raczej nie.
+Will do.	Tak zrobię.
+Sure.	Pewnie.
+Afternoon.	Dzień dobry.
+What do you want?	Czego chcesz?
+What's wrong?	Co się stało?
+What happened?	Co się stało?
+Are you sure?	Na pewno?
+I see.	Rozumiem.
+All right.	W porządku.
+Yes, of course.	Tak, oczywiście.
+I'll come back later.	Wrócę później.
+No problem.	Nie ma sprawy.
+Very well.	Niech tak będzie.
+That sounds good.	Brzmi dobrze.
+Do you need any help?	Potrzebujesz pomocy?
+I can help you.	Mogę ci pomóc.
+I'm looking for work.	Szukam pracy.
+How much?	Ile?
+How do I get there?	Jak tam dotrzeć?
+Where can I find it?	Gdzie to znajdę?
+Would you like to buy something?	Chcesz coś kupić?
+Can I buy something?	Czy mogę coś kupić?
+What are you selling?	Co sprzedajesz?
+What do you have for sale?	Co masz na sprzedaż?
+Here you go.	Proszę, oto i to.
+Good luck!	Powodzenia!
+See you soon.	Do zobaczenia.
+Maybe.	Może.
+Why not?	Czemu nie?
+Let's do it.	Zróbmy to.
+Wait a moment.	Chwileczkę.
+I understand.	Rozumiem.
+I don't understand.	Nie rozumiem.
+I need to think about it.	Muszę się zastanowić.
+I need more information.	Potrzebuję więcej informacji.
+I'm looking for a quest.	Szukam zadania.
+I wanted to use your anvils.	Chcę skorzystać z twoich kowadeł.
+Yes, I will get you the materials.	Tak, przyniosę ci materiały.
+I'm looking for Jimmy the Chisel.	Szukam Jimmy'ego Dłuta.
+Hi, I need to talk to you about chicken cages!	Cześć, muszę pogadać o klatkach dla kur!
+Talk about One Small Favour.	Porozmawiaj o zadaniu „Mała przysługa”.
+I want to join your organisation.	Chcę dołączyć do waszej organizacji.
+Can you tell me about the job?	Możesz opowiedzieć mi o pracy?
+Ok, I'll do the job.	Dobrze, zajmę się tym.
+
+# Odpowiedzi z poradników zadań
+What is the first thing I must do?	Od czego mam zacząć?
+What is the second thing you need?	Czego jeszcze potrzebujesz?
+How about some sort of wig?	A może peruka?
+Can you sell me a rune platebody?	Możesz mi sprzedać runiczny napierśnik?
+The Guildmaster of the Champions' Guild told me.	Powiedział mi o tym mistrz Gildii Mistrzów.
+How can I find the route to Crandor?	Jak znaleźć drogę na Crandor?
+Aha, sounds like a quest. I'll help.	Aha, brzmi jak zadanie. Pomogę.
+I'm looking for a guy called Ernest.	Szukam człowieka o imieniu Ernest.
+Change him back this instant!	Natychmiast przywróć mu ludzką postać!
+I am in search of a quest.	Rozglądam się za zadaniem.
+Yes, help me become one with my darker side.	Tak, pomóż mi pogodzić się z moją mroczną stroną.
+I'm in search of a quest.	Szukam jakiegoś zadania.
+I've been sent to help purify the Varrock stone circle.	Mam pomóc oczyścić kamienny krąg w Varrock.
+Ok, I'll do that then.	Dobrze, w takim razie to zrobię.
+I don't care. I'm going in anyway.	Nie obchodzi mnie to. I tak tam wejdę.
+Perhaps I could help to find her for you?	Może mogę pomóc ci ją znaleźć?
+Yes, ok, I'll let her know.	Tak, dobrze. Dam jej znać.
+
+# Nazwy postaci i miejsc używane w nagłówkach i skrótach dziennika
+the Goblin Generals	goblińscy generałowie
+Goblin Village	Wioska Goblinów
+Lumbridge Castle	Zamek Lumbridge
+the Cook	kucharz
+Fred the Farmer	rolnik Fred
+Father Aereck	ojciec Aereck
+Father Urhney	ojciec Urhney
+Duke Horacio	książę Horacio
+Wizard Sedridor	czarodziej Sedridor
+Wizards' Tower	Wieża Czarodziejów
+Wizard Mizgog	czarodziej Mizgog
+Grand Exchange	Wielka Giełda
+Draynor Village	Wioska Draynor
+Varrock Palace	pałac Varrock
+Champions' Guild	Gildia Mistrzów
+Mining Guild	Gildia Górników
+Fishing Guild	Gildia Wędkarzy
+Warriors' Guild	Gildia Wojowników
+Crafting Guild	Gildia Rzemieślników
+Cooking Guild	Gildia Kucharzy
+Legends' Guild	Gildia Legend
+Heroes' Guild	Gildia Bohaterów
+Draynor Manor	Dwór Draynor
+Paterdomus Mausoleum	mauzoleum Paterdomus
+Castle Drakan	zamek Drakan
+
+# Kolejne kwestie z zadań i powtarzalne fragmenty rozmów
+You seem worried, what's up?	Wyglądasz na zmartwionego. Co się stało?
+I'd be happy to help!	Chętnie pomogę!
+I think so.	Tak mi się wydaje.
+A man came to me with the King's seal.	Przyszedł do mnie człowiek z pieczęcią króla.
+None of the above.	Żadna z powyższych odpowiedzi.
+Father Aereck sent me to talk to you.	Ojciec Aereck przysłał mnie do ciebie.
+He's got a ghost haunting his graveyard.	Na jego cmentarzu straszy duch.
+Ok, let me help then.	Dobrze, w takim razie pomogę.
+I'm looking for a quest!	Szukam zadania!
+Okay, here you are.	Dobrze, proszę.
+Actually, I'm not interested.	Jednak mnie to nie interesuje.
+Yes, certainly.	Tak, oczywiście.
+Quest.	Zadanie.
+Anything I can help with?	Mogę w czymś pomóc?
+Now that I think about it, you're right!	Jak się nad tym zastanowię, masz rację!
+Are you a member of the Group of Advanced Gardeners?	Należysz do Grupy Zaawansowanych Ogrodników?
+Give me a quest please.	Poproszę o zadanie.
+How can I help?	Jak mogę pomóc?
+What do you need help with?	W czym potrzebujesz pomocy?
+What's the matter?	Co się stało?
+Is something wrong?	Czy coś się stało?
+Are you all right?	Wszystko w porządku?
+Are you okay?	Dobrze się czujesz?
+What happened here?	Co się tutaj stało?
+What are you talking about?	O czym ty mówisz?
+What brings you here?	Co cię tu sprowadza?
+What are you looking for?	Czego szukasz?
+Do you know where he is?	Wiesz, gdzie on jest?
+Do you know where she is?	Wiesz, gdzie ona jest?
+Where did you get it?	Skąd to masz?
+What should I look for?	Czego mam szukać?
+What do you need?	Czego potrzebujesz?
+What else do you need?	Czego jeszcze potrzebujesz?
+What do I need to bring?	Co mam przynieść?
+What do I have to do?	Co mam zrobić?
+Can you tell me about it?	Możesz mi o tym opowiedzieć?
+Tell me more.	Opowiedz mi więcej.
+Go on.	Mów dalej.
+Please continue.	Mów dalej, proszę.
+I'll do it.	Zrobię to.
+I'll try.	Spróbuję.
+I can do that.	Mogę to zrobić.
+Count me in.	Możesz na mnie liczyć.
+I have what you asked for.	Mam to, o co prosisz.
+I've got what you wanted.	Mam to, czego potrzebujesz.
+Have you got everything?	Masz już wszystko?
+I've got everything.	Mam wszystko.
+I'll bring them to you.	Przyniosę ci je.
+I'll see what I can do.	Zobaczę, co da się zrobić.
+I could use your help.	Przyda mi się twoja pomoc.
+Can you show me?	Możesz mi pokazać?
+Where should I go?	Dokąd mam iść?
+Where are we going?	Dokąd idziemy?
+Come with me.	Chodź ze mną.
+Follow me.	Chodź za mną.
+Take this.	Weź to.
+Keep it.	Zatrzymaj to.
+Hold on.	Zaczekaj.
+That doesn't sound good.	To nie brzmi dobrze.
+You were right.	Masz rację.
+I'll be careful.	Będę uważać.
+Are we ready?	Wszystko gotowe?
+That's all for now.	Na razie to wszystko.
+I should be going.	Muszę już iść.
+I'll leave you to it.	W takim razie zostawię cię przy pracy.
+Thank you for your help.	Dziękuję za pomoc.
+You're welcome.	Nie ma za co.
+I appreciate it.	Doceniam to.
+Goodbye for now.	Do zobaczenia.
+We meet again.	Znowu się spotykamy.
+Long time no see.	Dawno się nie widzieliśmy.
+It's good to see you.	Miło cię widzieć.
+What did you find?	Co udało ci się znaleźć?
+I don't believe you.	Nie wierzę ci.
+Do you have a quest for me?	Masz dla mnie jakieś zadanie?
+I am looking for a quest.	Szukam zadania.
+Do you have any work for me?	Masz dla mnie jakąś pracę?
+What kind of work?	Co to za praca?
+I'll come back when I'm ready.	Wrócę, gdy będę w gotowości.
+Maybe some other time.	Może innym razem.
+
+# Wybory z kolejnej partii poradników questowych.
+Do you have any quests?	Masz jakieś zadania?
+Yes, I am interested.	Tak, interesuje mnie to.
+I want to become a Fremennik!	Chcę dołączyć do Fremenników!
+Ask about anything else.	Zapytaj o coś innego.
+Ask about the Merchant's trial	Zapytaj o próbę kupca
+So where is this crest?	Więc gdzie jest ten herb?
+Are you Caleb Fitzharmon?	Jesteś Calebem Fitzharmonem?
+So can I have your bit?	Mogę dostać twój kawałek?
+Ok, I will get those.	Dobrze, przyniosę je.
+Who is through that door?	Kto jest za tymi drzwiami?
+This is urgent though! Someone's been kidnapped!	To pilne! Kogoś porwano!
+Do you know what's in the cure?	Wiesz, z czego robi się lekarstwo?
+I was wondering what was down those stairs?	Ciekawi mnie, co jest na dole tych schodów.
+Well, let's be friends!	No to zostańmy przyjaciółmi!
+And how am I meant to do that?	A jak mam to zrobić?
+Ever made any cursed voyages?	Masz za sobą jakąś przeklętą wyprawę?
+Talk about lucky charms.	Porozmawiaj o talizmanach na szczęście.
+I'm making a cursed voyage.	Wybieram się w przeklęty rejs.
+I'm ready, let's go.	Wszystko gotowe, ruszajmy.
+Yep, that would be me.	Tak, to ja.
+I'm aware, no need to tell me about them.	Wiem o tym. Możesz pominąć wyjaśnienia.
+What happened to him?	Co się z nim stało?
+What happened to her?	Co się z nią stało?
+Can you tell me what happened?	Możesz mi powiedzieć, co się stało?
+How am I supposed to get there?	Jak mam się tam dostać?
+How did you get here?	Jak się tu udało dostać?
+What is the meaning of this?	Co to ma znaczyć?
+I have some questions.	Mam kilka pytań.
+Can I ask you a question?	Mogę zadać ci pytanie?
+I have a question for you.	Mam do ciebie pytanie.
+Would you mind helping me?	Możesz mi pomóc?
+Is that all?	Czy to wszystko?
+What else can I do?	Co jeszcze mogę zrobić?
+Is there anything else?	Czy jest coś jeszcze?
+I think I understand.	Chyba rozumiem.
+I'm afraid not.	Obawiam się, że nie.
+I don't think so.	Raczej nie.
+Tell me about yourself.	Opowiedz mi o sobie.
+Can you be more specific?	Możesz powiedzieć dokładniej?
+That's a good idea.	To dobry pomysł.
+That's a bad idea.	To zły pomysł.
+What did you say?	Co mówisz?
+Do you have it?	Masz to?
+Can I have it?	Mogę to dostać?
+Can I borrow it?	Mogę to pożyczyć?
+I brought it with me.	Mam to przy sobie.
+You can have it back.	Możesz to odzyskać.
+I need some help.	Potrzebuję pomocy.
+I'll have a look.	Rozejrzę się.
+Give me a moment.	Daj mi chwilę.
+I must be going.	Muszę już iść.
+I'll let you know.	Dam ci znać.
+I'll be right back.	Zaraz wrócę.
+I can't do that.	Nie mogę tego zrobić.
+I have to go.	Muszę iść.
+Can you hear me?	Słyszysz mnie?
+Let's get out of here.	Wynośmy się stąd.
+Watch out!	Uważaj!
+Be careful.	Uważaj na siebie.
+Don't worry.	Nie martw się.
+Do you remember me?	Pamiętasz mnie?
+Have we met before?	Czy my się znamy?
+Who sent you?	Kto cię przysłał?
+Are you looking for something?	Czegoś szukasz?
+Can you give me a hint?	Możesz dać mi wskazówkę?
+We need to hurry.	Musimy się pospieszyć.
+What are we waiting for?	Na co czekamy?
+We should get going.	Powinniśmy ruszać.
+Please help me.	Pomóż mi, proszę.
+I'm sorry.	Przykro mi.
+I don't mind.	Nie mam nic przeciwko.
+
+# Etykiety umiejętności i poradników.
+Skill Guide	Poradnik umiejętności
+Skill Guides	Poradniki umiejętności
+Level-up Guide	Poradnik awansu
+Level	Poziom
+Levels	Poziomy
+Level:	Poziom:
+Total level:	Łączny poziom:
+Experience	Doświadczenie
+Experience:	Doświadczenie:
+Total XP	Łączne PD
+Total XP:	Łączne PD:
+Current XP	Obecne PD
+Current XP:	Obecne PD:
+Next level	Następny poziom
+Next level:	Następny poziom:
+Remaining XP	Pozostałe PD
+Remaining XP:	Pozostałe PD:
+XP to next level	PD do awansu
+XP to next level:	PD do awansu:
+Current level	Obecny poziom
+Base level	Poziom podstawowy
+Unlocked	Odblokowane
+Unlocks	Do odblokowania
+Level requirements	Wymagane poziomy
+Free-to-play	Dla wszystkich graczy
+Armour	Zbroje
+Weapons	Bronie
+Other	Pozostałe
+Overview	Przegląd
+Close	Zamknij
+Move	Przenieś
+Show level & unlocks	Pokaż poziom i odblokowane opcje
+Level-up guide list	Lista odblokowanych opcji
+Congratulations, you just advanced a skill level!	Gratulacje! Awans o poziom!
+You have completed a quest!	Zadanie ukończone!
+You are awarded:	Otrzymujesz:
+Total Quest Points:	Łączne punkty zadań:
+Quest Points Awarded:	Zdobyte punkty zadań:
